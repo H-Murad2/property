@@ -1,0 +1,33 @@
+.nav{
+    background-color: rgb(0, 85, 85);
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+.swiper {
+  position: relative;
+  z-index: 1;
+}
+header {
+  position: relative;
+}
+input::placeholder{
+    padding-left: 10px;
+}
+
+#mob-swiper {
+  display: block; 
+}
+
+@media (min-width: 1024px) {
+  #mob-swiper {
+    display: none; 
+  }
+}
+
+
+#mob-swiper .swiper-slide {
+  width: 100% !important;
+}
